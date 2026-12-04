@@ -75,6 +75,9 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"
                </note>
             </place>
          </listPlace>
+         <listRelation>
+            <relation name="betmas:formerlyAlsoListedAs" active="INS0588AHT" passive="INS0980Manbara"></relation>
+         </listRelation>
       </body>
    </text>
 </TEI>
