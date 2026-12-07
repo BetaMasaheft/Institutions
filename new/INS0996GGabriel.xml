@@ -104,8 +104,8 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                     </note>
                 </place>
                 <listRelation>
-                    <relation name="gn:nearBy" active="INS0996Gabriel" passive="LOC3288Gannat"/>
-                    <relation name="dc:relation" active="INS0996Gabriel" passive="LOC1058AbunBe"/>
+                    <relation name="gn:nearBy" active="INS0996GGabriel" passive="LOC3288Gannat"/>
+                    <relation name="dc:relation" active="INS0996GGabriel" passive="LOC1058AbunBe"/>
                 </listRelation>                
             </listPlace>
             <listBibl type="secondary">
