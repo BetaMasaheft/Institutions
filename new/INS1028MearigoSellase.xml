@@ -82,7 +82,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                     </note>
                 </place>
                 <listRelation>
-                    <relation name="skos:exactMatch" active="LOC7477MaarigoSellase" passive="LOC7475Maarigo"/>
+                    <relation name="skos:exactMatch" active="INS1028MearigoSellase" passive="LOC7475Maarigo"/>
                 </listRelation>
             </listPlace>
         </body>
