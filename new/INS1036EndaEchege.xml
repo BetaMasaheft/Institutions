@@ -54,7 +54,19 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <region type="zone" ref="LOC6654CentralTegray"/>
                     <settlement ref="LOC5278Qwalla" type="warada" notBefore="2020-01-01">waradā Qʷalʿā Tamben</settlement>
                     <country ref="LOC3010Ethiop"/>
+     
+                <note>
+                    <date type="foundation" notBefore="1600" notAfter="1699">The foundation took place in the 17th century, possibly  between 1667 and 1682
+                        (during the reign of <persName ref="PRS10375Yohanne">King Yoḥannǝs I</persName>). The further history of the community is associated also with
+                        <persName ref="PRS1489Agnateyo">ʾəč̣č̣age ʾAgnātyos</persName>.</date>
+                    <ab type="history">Gadām.</ab>                         
+                </note>
                 </place>
+                <listRelation>
+                    <listRelation><relation name="skos:exactMatch" active="INS1036EndaEchege" passive="LOC2887EndaEc">
+                    </relation></listRelation>
+                </listRelation>
+                
                 <listRelation>
                     <listRelation><relation name="skos:exactMatch" active="INS1036EndaEchege" passive="LOC2887EndaEc">
                         
